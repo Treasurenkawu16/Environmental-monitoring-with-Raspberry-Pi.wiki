@@ -11,3 +11,4 @@ The components used for this sensor circuit are:
 A schematic of the circuit is shown here:
 
 A PCB capture is illustrated below:
+![pcb_light sensor](https://cloud.githubusercontent.com/assets/26691991/24828179/bd664fe2-1c4f-11e7-971f-8fb9b9fa09a1.jpg)
