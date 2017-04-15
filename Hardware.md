@@ -4,3 +4,6 @@ Therefore, the hardware can be divided into two major modules:
 * ADC module with I2C communication
 * Sensor modules, including light, temperature and humidity sensors
 
+The datasheets for each sensor and for the ADC module are available at: [Datasheets Git](https://github.com/Treasurenkawu16/Environmental-monitoring-with-Raspberry-Pi/wiki/Datasheets)
+
+
