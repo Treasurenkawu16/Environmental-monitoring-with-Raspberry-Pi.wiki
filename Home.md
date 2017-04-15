@@ -1,4 +1,4 @@
-#  Welcome to the Scalable Environmental Monitoring with Raspberry Pi Wiki! 
+#  Welcome to the Scalable Environmental Monitoring System with Raspberry Pi Wiki! 
 
 The present repository demonstrates how to use the Raspberry Pi together with a self-made ADC module to read analogue data from 3 sensors:
 
