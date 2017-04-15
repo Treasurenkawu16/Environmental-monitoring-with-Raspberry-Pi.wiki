@@ -1,4 +1,4 @@
-All datasheets for the sensors, as well as the ADC chip can be found here:
+All datasheets for the sensors, as well as for the ADC chip can be found here:
 
 ADC3424 Chip Datasheet:
 [adc3424.pdf](https://github.com/Treasurenkawu16/Environmental-monitoring-with-Raspberry-Pi/files/923618/adc3424datasheet.pdf)
