@@ -1,3 +1,13 @@
+The components used for the temperature sensor circuit are:
+- 2 200 resistors
+- 2 2K resistors
+- 1 100nF capacitor
+- LM35 temperature sensor
+
+The components used for the humidity sensor circuit are:
+- 1 85K resistor
+- HIH4000 humidity sensor
+
 A schematic of the temperature and humidity sensors is shown below:
 ![temp and humidity_schematic](https://cloud.githubusercontent.com/assets/26691991/25064292/6d90cbfa-21ef-11e7-87b6-eb338d887ff3.png)
 
