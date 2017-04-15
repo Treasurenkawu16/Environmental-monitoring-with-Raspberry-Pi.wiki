@@ -9,7 +9,16 @@ The components used for this sensor circuit are:
 * Headers: control, output and power supply header
 
 A schematic of the circuit is shown here:
-![light sensor schematic](https://cloud.githubusercontent.com/assets/26691991/24828185/d6e83192-1c4f-11e7-9120-aa46e50710d4.jpg)
+![light_schematic](https://cloud.githubusercontent.com/assets/26691991/25064278/3ffca86c-21ef-11e7-8d98-ec85e6686ea7.png)
 
-A PCB capture is illustrated below:
-![pcb_light sensor](https://cloud.githubusercontent.com/assets/26691991/24828179/bd664fe2-1c4f-11e7-971f-8fb9b9fa09a1.jpg)
+PCB captures are illustrated below:
+
+Light PCB Top:
+![light_pcb_top](https://cloud.githubusercontent.com/assets/26691991/25064275/2ec9124c-21ef-11e7-9a42-25683bde2cfc.png)
+
+Light PCB Bottom:
+![light_pcb_bottom](https://cloud.githubusercontent.com/assets/26691991/25064277/378b014c-21ef-11e7-8402-251bfb9e60f7.png)
+
+Light PCB Top and Bottom:
+![light_pcb_top and bottom](https://cloud.githubusercontent.com/assets/26691991/25064279/48ecfc9c-21ef-11e7-8ed0-8a2c028292e1.png)
+
