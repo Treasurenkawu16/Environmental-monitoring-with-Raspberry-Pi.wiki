@@ -1,4 +1,4 @@
-The ADC module designed for this project uses an ADC component that allows multiple analogue inputs. The ADC module is powered by 5V supply. Therefore, a voltage translator is used to convert the voltage to 3.3V, which is compatible with RPI. A full list of the ADC module components is as follows:
+1. The ADC module designed for this project uses an ADC component that allows multiple analogue inputs. The ADC module is powered by 5V supply. Therefore, a voltage translator is used to convert the voltage to 3.3V, which is compatible with RPI. A full list of the ADC module components is as follows:
 * ADC chip: MCP3424 
 * 2 transistors: BSS138
 * 9 10K resistors
