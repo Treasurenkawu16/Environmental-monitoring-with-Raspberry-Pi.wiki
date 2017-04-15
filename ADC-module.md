@@ -7,8 +7,16 @@ The ADC module designed for this project uses an ADC component that allows multi
 * 10uF capacitor
 * 3 headers: address header, sensor input header, RPI header
 
-A schematic of the ADC module can be seen below:
-...
+ADC PCB Top:
+![adctop](https://cloud.githubusercontent.com/assets/26691991/25063815/c5d7482a-21e5-11e7-9d35-40ec71e88643.PNG)
 
-A PCB capture is shown:
-![pcb_capture](https://cloud.githubusercontent.com/assets/26691991/24827909/d65eef40-1c4a-11e7-838a-8779d913807d.PNG)
+ADC PCB Bottom:
+![adcbot](https://cloud.githubusercontent.com/assets/26691991/25063821/d58be73a-21e5-11e7-86ed-0527212442df.PNG)
+
+ADC PCB Both top and bottom:
+![adctopnbot](https://cloud.githubusercontent.com/assets/26691991/25063824/dfe7e31e-21e5-11e7-8b26-d7aa63e6daa9.PNG)
+
+ADC Schematic:
+![adcschem](https://cloud.githubusercontent.com/assets/26691991/25063829/e88f67b2-21e5-11e7-9465-5672331f3014.PNG)
+
+
